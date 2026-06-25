@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+
+# Editor and workspace files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

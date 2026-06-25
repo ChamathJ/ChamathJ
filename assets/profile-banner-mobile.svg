@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Chamath Jayasinghe mobile profile banner</title>
+  <desc id="desc">Mobile friendly finance, analytics, and AI themed profile banner.</desc>
+  <defs>
+    <linearGradient id="mobileBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="0.58" stop-color="#12355b" />
+      <stop offset="1" stop-color="#0f766e" />
+    </linearGradient>
+    <filter id="mobileGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="720" height="620" rx="24" fill="url(#mobileBg)" />
+
+  <g opacity="0.16">
+    <circle cx="566" cy="114" r="118" fill="#38bdf8">
+      <animate attributeName="r" values="108;128;108" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="526" cy="460" r="138" fill="#34d399">
+      <animate attributeName="r" values="124;150;124" dur="8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <g transform="translate(54 72)">
+    <text x="0" y="0" fill="#dbeafe" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="18" letter-spacing="4">FINANCE x ANALYTICS x AI</text>
+    <text x="0" y="76" fill="#ffffff" font-family="Inter,Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="58" font-weight="650" letter-spacing="-0.4">Chamath</text>
+    <text x="0" y="138" fill="#ffffff" font-family="Inter,Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="58" font-weight="650" letter-spacing="-0.4">Jayasinghe</text>
+    <text x="0" y="200" fill="#e2e8f0" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="25">PhD Research Fellow in Finance</text>
+    <text x="0" y="235" fill="#e2e8f0" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="25">at Nord University</text>
+    <text x="0" y="292" fill="#cbd5e1" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="20">Data analysis · Forecasting · Machine learning</text>
+    <text x="0" y="324" fill="#cbd5e1" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="20">LLMs · Decision support</text>
+  </g>
+
+  <g transform="translate(104 404)" opacity="0.86">
+    <g fill="none" stroke="#dbeafe" stroke-opacity="0.26" stroke-width="2.5">
+      <path d="M0 90L118 28L238 76L388 10" />
+      <path d="M118 28L216 0L388 10" stroke-opacity="0.14" />
+      <path d="M118 28L238 76L308 138" stroke-opacity="0.14" />
+    </g>
+    <g fill="#e0f2fe" filter="url(#mobileGlow)">
+      <circle cx="0" cy="90" r="7" />
+      <circle cx="118" cy="28" r="7" />
+      <circle cx="216" cy="0" r="6" opacity="0.76" />
+      <circle cx="238" cy="76" r="7" />
+      <circle cx="308" cy="138" r="6" opacity="0.76" />
+      <circle cx="388" cy="10" r="7" />
+      <circle cx="118" cy="28" r="14" fill="none" stroke="#a7f3d0" stroke-width="2" opacity="0.65">
+        <animate attributeName="r" values="11;22;11" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.65;0;0.65" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="238" cy="76" r="14" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.55">
+        <animate attributeName="r" values="11;21;11" dur="4.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+    </g>
+  </g>
+
+  <g transform="translate(54 548)" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="16" fill="#e2e8f0">
+    <g>
+      <rect width="134" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" />
+      <text x="22" y="25">Forecasting</text>
+    </g>
+    <g transform="translate(150 0)">
+      <rect width="176" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" />
+      <text x="22" y="25">Machine learning</text>
+    </g>
+    <g transform="translate(342 0)">
+      <rect width="86" height="38" rx="19" fill="#ffffff" fill-opacity="0.1" />
+      <text x="22" y="25">LLMs</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="28" role="img" aria-label="LINKEDIN: CHAMATHJAYAS">
+  <title>LINKEDIN: CHAMATHJAYAS</title>
+  <g shape-rendering="crispEdges">
+    <rect width="98" height="28" fill="#263238" />
+    <rect x="98" width="124" height="28" fill="#0A66C2" />
+  </g>
+  <g fill="#fff">
+    <rect x="10" y="8" width="12" height="12" rx="1.5" />
+    <circle cx="13.2" cy="11.1" r="1.15" fill="#263238" />
+    <path fill="#263238" d="M12.1 13.1h2.1v5h-2.1zM15.2 13.1h2v.7c.3-.5.9-.9 1.8-.9 1.9 0 2.3 1.2 2.3 2.8v2.4h-2.1v-2.2c0-.7 0-1.4-.9-1.4s-1 .7-1 1.3v2.3h-2.1z" />
+  </g>
+  <g fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10">
+    <text x="32" y="18" letter-spacing="1">LINKEDIN</text>
+    <text x="110" y="18" font-weight="700" letter-spacing="0.6">CHAMATHJAYAS</text>
+  </g>
+</svg>
